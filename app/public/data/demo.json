@@ -1,0 +1,128 @@
+{
+  "project": "Worthy of Them",
+  "tagline": "They've always been worthy. Now it's our turn.",
+  "license": "Apache-2.0",
+  "currency": "RM",
+  "fx_rm_per_usd": null,
+  "external_data": [],
+  "payments": "sandbox only, synthetic donors, no real money",
+  "model": null,
+  "model_note": "Model results are added by the notebook export on the official data. None are shown here.",
+  "photo_coach": [
+    "Face visible, eyes toward the camera",
+    "Daylight, no harsh flash",
+    "Whole body in at least one shot",
+    "Plain, uncluttered background",
+    "Taken at the animal's eye level"
+  ],
+  "animals": [
+    {
+      "id": "benner",
+      "name": "Benner",
+      "hypothetical_without_help": true,
+      "hypothetical_label": "Hypothetical: Benner is already adopted and happy. The without-help side is imagined to show how the idea works.",
+      "art_label": "AI-illustrated from his real photo",
+      "sample_label": "Sample/historical data. This animal is not currently available for adoption.",
+      "cohort_text": null,
+      "cohort_note": "Cohort wording (\"About X in 10 animals like him are never adopted\") appears here once the notebook export runs on the official data.",
+      "history_summary": null,
+      "captions": {
+        "start": "Tap Benner's picture",
+        "history": "Benner waited, and waited…",
+        "still": "Every day, watching the door. Hoping today is the day.",
+        "question": "But what if you could change Benner's life?",
+        "hope": "This could be Benner's life. Will you help?",
+        "plan": "Will you help change Benner's life?"
+      },
+      "cards": [
+        {
+          "card": 1,
+          "kind": "vet",
+          "title": "The vet",
+          "sub": "Checkup, shots, neuter",
+          "price": 150,
+          "crop": "50% 30%",
+          "done": "The vet is covered. Benner is checked, shot, and ready."
+        },
+        {
+          "card": 2,
+          "kind": "socialization",
+          "title": "Socialization",
+          "sub": "Learning that people are kind",
+          "price": 80,
+          "crop": "50% 55%",
+          "done": "Socialization funded. People are kind, Benner."
+        },
+        {
+          "card": 3,
+          "kind": "training",
+          "title": "Training",
+          "sub": "Leash manners, the basics",
+          "price": 120,
+          "crop": "50% 75%",
+          "done": "Training funded. Good boy loading…"
+        },
+        {
+          "card": 4,
+          "kind": "going_home",
+          "title": "Going home",
+          "sub": "A family of his own",
+          "price": 100,
+          "crop": "50% 40%",
+          "done": "Benner is home. \"Thank you for my life!\""
+        }
+      ],
+      "goal": 450,
+      "images": [
+        {
+          "slot": 1,
+          "role": "real_photo",
+          "src": "img/benner/photo.jpg",
+          "generated": false,
+          "status": "withheld-pending-owner-ok"
+        },
+        {
+          "slot": 2,
+          "role": "vet",
+          "src": "img/benner/vet.webp",
+          "generated": false,
+          "templated": true,
+          "status": "placeholder-crop-of-still"
+        },
+        {
+          "slot": 3,
+          "role": "need_1",
+          "src": "img/benner/need1.webp",
+          "generated": true,
+          "status": "placeholder-crop-of-still"
+        },
+        {
+          "slot": 4,
+          "role": "need_2",
+          "src": "img/benner/need2.webp",
+          "generated": true,
+          "status": "placeholder-crop-of-still"
+        },
+        {
+          "slot": 5,
+          "role": "going_home",
+          "src": "img/benner/home.webp",
+          "generated": false,
+          "templated": true,
+          "status": "placeholder-crop-of-best"
+        },
+        {
+          "slot": 6,
+          "role": "best_outcome",
+          "src": "img/benner/best.webp",
+          "generated": true,
+          "also": "intro_hopeful",
+          "status": "ready"
+        }
+      ],
+      "still_art": "img/benner/still_art.webp",
+      "markings_qa": "pending human spot-check"
+    }
+  ],
+  "donors": []
+}

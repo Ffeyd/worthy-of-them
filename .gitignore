@@ -1,0 +1,12 @@
+# Competition data is NOT committed. See README for how to download it.
+data/
+*.csv
+export/
+# Secrets and tooling
+.env
+.env.*
+.vercel/
+node_modules/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
