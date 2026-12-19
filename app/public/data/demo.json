@@ -91,8 +91,9 @@
           "slot": 1,
           "role": "real_photo",
           "src": "img/benner/photo.jpg",
-          "generated": false,
-          "status": "withheld-pending-owner-ok"
+          "generated": true,
+          "status": "ready",
+          "photo_note": "AI-edited from his real photo: background replaced with a generic realistic setting, people/clutter removed, red-eye fixed. Dog and markings unchanged."
         },
         {
           "slot": 2,
